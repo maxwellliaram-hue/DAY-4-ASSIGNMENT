@@ -1,16 +1,16 @@
-# Day 4 Assignment Submission
+Day 4 Assignment Submission
 
-## A) Problem Identification and Team Setup
+A) Problem Identification and Team Setup
 
 Many students struggle to manage assignments, deadlines, and study tasks because their information is spread across different platforms such as email, class portals, and group chats. This often leads to missed deadlines, confusion, and unnecessary stress, especially during busy academic weeks. Our team identified this problem through personal experience and observation, and we believe it can be solved with a simple software product that brings deadlines, reminders, and task tracking into one clear platform. This solution would help students stay organised, reduce missed work, and improve their academic performance.
 
 Team roles:
 - Maxwell Liaram — Presenter
-- [Designer Name] — Designer
-- [Product Owner Name] — Product Owner
-- [Researcher Name] — Researcher
+- [Team Member] — Designer
+- [Maxwell liaram] — Product Owner
+- [Team Member] — Researcher
 
-## B) Sprint Planning on a Project Management Board
+ B) Sprint Planning on a Project Management Board
 
 Create a project board with the following columns:
 - Backlog
@@ -18,7 +18,7 @@ Create a project board with the following columns:
 - In Review
 - Done
 
-### Backlog User Stories
+Backlog User Stories
 
 1. As a student, I want to see all my deadlines in one place so that I do not miss important submissions.
    - Acceptance criterion: A dashboard displays all upcoming deadlines with dates and course names.
@@ -44,7 +44,7 @@ Create a project board with the following columns:
 8. As a student, I want to add notes to tasks so that I can store important information.
    - Acceptance criterion: Users can attach notes to any task for extra context.
 
-### Sprint 1 Priorities
+Sprint 1 Priorities
 
 The four highest-priority stories for Sprint 1 are:
 - See all deadlines in one place
@@ -52,6 +52,6 @@ The four highest-priority stories for Sprint 1 are:
 - Receive notifications when deadlines change
 - Mark tasks as complete
 
-### Why These Four Were Chosen
+Why These Four Were Chosen
 
 We selected these four stories because they represent the core value of the product: helping students stay organised and avoid missing deadlines. These features solve the main problem directly and provide immediate benefit to the user. The other stories are still useful, but they are secondary enhancements that can be developed later once the essential experience is working well.
